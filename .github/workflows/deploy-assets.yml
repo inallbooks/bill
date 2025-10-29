@@ -1,0 +1,16 @@
+name: Deploy Assets to CDN
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'assets/**'
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Deploy to jsDelivr
+        run: |
+          curl -X POST "https://api.jsdelivr.com/v1/gh/inallbooks/bill@${{ github.sha }}" \
+                -H "Content-Type: application/json" \
+                -d '{"id": "bill"}'

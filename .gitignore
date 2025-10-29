@@ -1,0 +1,9 @@
+# Ignore everything except assets folder
+*
+!assets/
+!assets/.gitkeep
+!.gitignore
+!.github/
+!.github/workflows/
+!.github/workflows/deploy-assets.yml
+!README.md
