@@ -1,7 +1,7 @@
 name: Deploy Assets to CDN
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
     paths:
       - 'assets/**'
 jobs:
